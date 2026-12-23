@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.1] - 2026-12-23
+
+### Changed
+
+- Refresh the Composer lock file and development dependencies.
+
 ## [3.0.0] - 2026-10-10
 
 This release follows 2.2.2 and uses a new major version because it changes
